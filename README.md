@@ -30,7 +30,7 @@ Elevendebloater allows you to change some basic settings. Do this by editing the
 
 ### License information
 
-Copyright (C) 2021-2025 Jacob Nilsson
+Copyright (C) 2021-2026 Jacob Nilsson
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by

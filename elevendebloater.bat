@@ -201,12 +201,3 @@ echo A list of your remaining applications has been written as well, see %locala
 cd %temp% && del /f /q .ed_temp
 
 pause && echo Exiting && exit
-
-::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-
-Thank you for using elevendebloater!!
-
-NOTE: If you have any issues to report, report at https://github.com/speediegq/elevendebloater/issues
-NOTE 2: I recently noticed that Softpedia has mirrored my tool. This is fine, I don't mind. If you get malware after downloading from there
-or if the tool has been modified in a way you don't like, please do not ask me for support.
-NOTE 3: If you are running Windows 10 LTSC 2019/2021, know that this tool is not compatible with that. (why would you use it with LTSC anyway)
